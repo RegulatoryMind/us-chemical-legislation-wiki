@@ -1,0 +1,80 @@
+---
+type: analysis
+title: Core horizontal legislation - start here
+status: n/a
+jurisdiction: US
+reference: TSCA (15 U.S.C. 2601 et seq.); OSH Act (29 U.S.C. 651 et seq.); FIFRA (7 U.S.C. 136 et seq.); EPCRA, CERCLA, RCRA, CAA, CWA, SDWA; HMTA; FHSA, CPSA, PPPA; security and trade controls
+effective_date: n/a
+last_verified: 2026-12-14
+sources: [[TSCA - Toxic Substances Control Act - summary]], [[29 CFR 1910.1200 - Hazard Communication Standard - summary]], [[FIFRA - Federal Insecticide, Fungicide, and Rodenticide Act - summary]], [[EPCRA - Emergency Planning and Community Right-to-Know Act - summary]], [[CERCLA - Comprehensive Environmental Response, Compensation, and Liability Act (Superfund) - summary]], [[RCRA - Resource Conservation and Recovery Act - summary]], [[HMTA - Federal Hazardous Materials Transportation Law - summary]], [[FHSA - Federal Hazardous Substances Act - summary]]
+tags: [core-horizontal, tsca, osha, fifra, epcra, cercla, rcra, caa, cwa, sdwa, hmr, cpsc, security, labelling]
+---
+
+# Core horizontal legislation - start here
+
+> **Key takeaways**
+> *What this page is for: the entry point to the US "core horizontal" chemical laws that apply across industries, with a map of who regulates what and where to read next.*
+> - **Status:** all core statutes and CFR parts in the wiki are in force as downloaded (U.S. Code 2024 edition; eCFR current at download in 2026-12); several rules have staged dates still running.
+> - **Impact on products, labels or dossiers:** a single cleaning or disinfection product can be touched by TSCA (ingredients), HazCom (SDS and workplace label), FHSA or FIFRA (consumer label), PPPA (closure), HMR (transport marks) and waste, release and air or water rules for the plant.
+> - **Deadlines:** nearest items are the FIFRA Spanish-label date (2026-12-29), the TSCA PFAS reporting window (opens 2027-01-31 or earlier) and the HazCom mixture dates (2027-11-19 and 2028-05-19); see [[Core horizontal legislation - deadlines and action checklist]].
+> - **Link to core law:** industry pages in [[Industries - start here]] build on this layer; there is no single US "chemicals act", so the exclusions between laws decide which regime applies.
+> - **Open risk:** the texts were read as downloaded; stays, extensions, court decisions and later amendments are flagged as items to verify on eCFR and the Federal Register.
+
+## The core layer in one paragraph
+The US has no single horizontal chemicals regulation like REACH or CLP. Instead the "core" is a set of federal statutes, each run by a different agency and each regulating a different point in the life of a chemical: TSCA controls substances and new chemicals (EPA); the OSHA Hazard Communication Standard controls classification, labels and safety data sheets for workplaces; FIFRA controls pesticides, including disinfectants and sanitizers (EPA); the Federal Hazardous Substances Act, Poison Prevention Packaging Act and Consumer Product Safety Act control household products (CPSC); EPCRA, CERCLA, RCRA, the Clean Air Act, Clean Water Act and Safe Drinking Water Act control inventories, releases, waste, emissions, discharges and drinking water; the Hazardous Materials Transportation Act controls shipping (DOT/PHMSA); and security and trade laws control precursors, explosives, chemical weapons and mercury exports (Source: [[TSCA - Toxic Substances Control Act - summary]], 15 U.S.C. 2601 et seq.; [[OSH Act - Occupational Safety and Health Act - summary]]; [[FIFRA - Federal Insecticide, Fungicide, and Rodenticide Act - summary]]; [[HMTA - Federal Hazardous Materials Transportation Law - summary]]). Sector laws in [[Industries - start here]] sit on top of these. How the layers fit is explained in [[Core horizontal legislation - how the core laws fit together]]; who makes the rules is in [[Core horizontal legislation - overview of decision-making bodies and timeline]].
+
+## Major core laws at a glance
+| Law | What it does | Agency | Key obligations for formulators and suppliers | Main pages |
+|---|---|---|---|---|
+| TSCA (15 U.S.C. 2601 et seq.) | Inventory of existing substances, review of new chemicals, risk evaluation and section 6 restrictions, reporting (Source: [[TSCA - Toxic Substances Control Act - summary]], 15 U.S.C. 2604-2607) | EPA | Substances must be on the Inventory or exempt; PMN before new manufacture or import; SNUR compliance; CDR (next period 2028-06-01 to 2028-09-30); PFAS reporting under part 705; section 6 bans such as TCE, PCE, methylene chloride (Source: [[40 CFR Part 711 - TSCA - Chemical Data Reporting (CDR) - summary]], § 711.20) | [[Toxic Substances Control Act (TSCA)]], [[TSCA - inventory, new chemicals, risk evaluation and reporting quick guide]], [[TSCA section 6 - banned and restricted chemicals and their deadlines]] |
+| OSHA Hazard Communication Standard (29 CFR 1910.1200) | Classification of hazards, labels, safety data sheets, training (Source: [[29 CFR 1910.1200 - Hazard Communication Standard - summary]]) | OSHA (NIOSH advises) | Formulators are "chemical manufacturers": classify, label shipped containers, issue 16-section SDS; 2024 update to GHS Rev. 7 (Source: [[OSHA HazCom 2024 final rule (alignment with GHS Rev. 7) - summary]]) | [[OSHA Hazard Communication Standard (29 CFR 1910.1200)]], [[HazCom 2024 - what changes for classification, labels and SDS]], [[Worker protection - HazCom, PELs, PSM and HAZWOPER]] |
+| OSHA exposure and process standards | Air contaminant limits, PSM, HAZWOPER, flammable liquids, laboratory standard (Source: [[29 CFR 1910.119 - Process Safety Management of Highly Hazardous Chemicals - summary]]) | OSHA | Own-site duties; PELs feed SDS section 8; PSM above threshold quantities | [[OSHA toxic and hazardous substances (29 CFR 1910 Subpart Z)]], [[OSHA Process Safety Management (29 CFR 1910.119)]] |
+| FIFRA (7 U.S.C. 136 et seq.) | Registration of pesticides, including antimicrobial products; labels; producer registration (Source: [[FIFRA - Federal Insecticide, Fungicide, and Rodenticide Act - summary]]) | EPA | A "kills germs" claim makes a product a pesticide: EPA registration, accepted label, data under 40 CFR 158, producer establishment registration; Spanish text for antimicrobial Toxicity Category I by 2026-12-29 | [[Federal Insecticide, Fungicide, and Rodenticide Act (FIFRA)]], [[Pesticide registration under FIFRA]], [[FIFRA - antimicrobial pesticides, affected industries and alignment with other laws]] |
+| FHSA, PPPA, CPSA | Consumer labels, child-resistant packaging, recalls and enforcement for household chemicals (Source: [[FHSA - Federal Hazardous Substances Act - summary]]; [[PPPA - Poison Prevention Packaging Act (special packaging of household substances) - summary]]) | CPSC | FHSA cautionary label for consumer cleaners; 16 CFR 1700.14 special packaging; certification and reporting duties | [[Federal Hazardous Substances Act (FHSA)]], [[Poison Prevention Packaging Act (PPPA)]], [[Consumer Product Safety Act (CPSA)]], [[Consumer product safety - CPSA, FHSA and PPPA for household chemicals]] |
+| EPCRA (42 U.S.C. 11001 et seq.) | Emergency planning, Tier I/II inventories, release notice, Toxics Release Inventory (Source: [[EPCRA - Emergency Planning and Community Right-to-Know Act - summary]]) | EPA, with SERCs and LEPCs | Tier I/II by 1 March; TRI Form R by 1 July; SDS and TRI notice to customers | [[Emergency Planning and Community Right-to-Know Act (EPCRA)]], [[Release reporting and emergency planning - EPCRA, CERCLA and TRI]] |
+| CERCLA (42 U.S.C. 9601 et seq.) | Hazardous substance list, reportable quantities, cleanup liability (Source: [[CERCLA - Comprehensive Environmental Response, Compensation, and Liability Act (Superfund) - summary]]) | EPA | Immediate notice to the National Response Center above the RQ; arranger liability for disposal; PFOA and PFOS at 1 lb since 2024-07-08 | [[CERCLA - Superfund]], [[CERCLA hazardous substances and reportable quantities (40 CFR Part 302)]] |
+| RCRA (42 U.S.C. 6901 et seq.) | Cradle-to-grave control of hazardous waste (Source: [[RCRA - Resource Conservation and Recovery Act - summary]]) | EPA, authorised States | Waste determination, generator category, manifests, land disposal notices for spent solvents and off-spec product | [[Resource Conservation and Recovery Act (RCRA)]], [[Hazardous waste - from characteristic waste to cradle-to-grave control]] |
+| Clean Air Act | Ozone-depleting substances, HFC phasedown, HAP rules, risk management programs (Source: [[CAA - Clean Air Act - summary]]) | EPA | Aerosol propellant limits (HFC from 2025-01-01); RMP for listed substances above thresholds | [[Clean Air Act (CAA)]], [[Air and water - CAA and CWA obligations for chemical suppliers]], [[Chemical accident prevention - PSM, RMP and CFATS]] |
+| Clean Water Act | Discharge permits, pretreatment, hazardous substance spills, oil spill plans (Source: [[CWA - Clean Water Act (Federal Water Pollution Control Act) - summary]]) | EPA, States | NPDES or pretreatment standards at plants; spill notification | [[Clean Water Act (CWA)]], [[CWA NPDES permits (40 CFR Part 122)]] |
+| Safe Drinking Water Act | Drinking water standards for public water systems; treatment-chemical and lead-free rules (Source: [[SDWA - Safe Drinking Water Act - summary]]) | EPA | Indirect: customers' MCL compliance (PFAS rule: MCLs by 2029-04-26) | [[Safe Drinking Water Act (SDWA)]], [[PFAS National Primary Drinking Water Regulation (2024)]] |
+| Hazardous Materials Regulations (49 CFR 171-180) | Classification, packaging, marking, labels, shipping papers, training for transport (Source: [[HMTA - Federal Hazardous Materials Transportation Law - summary]]) | DOT/PHMSA | Transport classification of every shipped product; separate from the GHS label | [[Federal Hazardous Materials Transportation Law (HMTA)]], [[Hazardous materials transport - HMR quick guide for shippers]] |
+| Security and trade controls | CFATS, DEA listed chemicals, ATF explosives, CWC, mercury export ban (Source: [[Controlled Substances Act (incl. listed chemicals - precursors) - summary]]) | DHS/CISA, DEA, ATF, Commerce and EPA | Records, reports, licences or facility security for listed chemicals; little effect on most formulated products | [[Security and trade controls - CFATS, CWC, precursors, explosives and mercury exports]] |
+
+## Reading order
+1. [[Core horizontal legislation - how the core laws fit together]] - the layers and the exclusions between laws.
+2. [[Statutes, CFR and Federal Register - how US chemical rules are made]] - how to read a citation and find the current text.
+3. [[TSCA - inventory, new chemicals, risk evaluation and reporting quick guide]] and [[HazCom 2024 - what changes for classification, labels and SDS]] - the two backbone regimes for ingredients and labels.
+4. [[FIFRA - antimicrobial pesticides, affected industries and alignment with other laws]] and [[Consumer product safety - CPSA, FHSA and PPPA for household chemicals]] - the product regimes for disinfectants and household cleaners.
+5. [[Release reporting and emergency planning - EPCRA, CERCLA and TRI]], [[Hazardous waste - from characteristic waste to cradle-to-grave control]], [[Air and water - CAA and CWA obligations for chemical suppliers]] - plant and environment duties.
+6. [[Core horizontal legislation - overview of decision-making bodies and timeline]], [[Federal preemption and state chemical laws]], [[PFAS across US federal law]] - cross-cutting themes.
+7. [[Core horizontal legislation - deadlines and action checklist]] - what to do and when.
+
+## Which page answers which question
+| Question | Page |
+|---|---|
+| Is this substance on the TSCA Inventory, and what if it is new? | [[TSCA - inventory, new chemicals, risk evaluation and reporting quick guide]] |
+| Which solvents are banned or restricted and when? | [[TSCA section 6 - banned and restricted chemicals and their deadlines]] |
+| How do I classify, label and write an SDS? | [[HazCom 2024 - what changes for classification, labels and SDS]] |
+| Which OSHA standard applies at my plant? | [[Worker protection - HazCom, PELs, PSM and HAZWOPER]] |
+| Does my "disinfects" claim need EPA registration? | [[FIFRA - antimicrobial pesticides, affected industries and alignment with other laws]] |
+| Does a household cleaner need a child-resistant closure? | [[Consumer product safety - CPSA, FHSA and PPPA for household chemicals]] |
+| Which spill, inventory or release report is due? | [[Release reporting and emergency planning - EPCRA, CERCLA and TRI]] |
+| How do I manage spent solvent or off-spec product? | [[Hazardous waste - from characteristic waste to cradle-to-grave control]] |
+| Aerosol propellants, VOC and discharges? | [[Air and water - CAA and CWA obligations for chemical suppliers]] |
+| Does my plant need a process safety or risk management program? | [[Chemical accident prevention - PSM, RMP and CFATS]] |
+| How do I ship the product? | [[Hazardous materials transport - HMR quick guide for shippers]] |
+| Are my chemicals on a precursor or security list? | [[Security and trade controls - CFATS, CWC, precursors, explosives and mercury exports]] |
+| Can a State add its own rules? | [[Federal preemption and state chemical laws]] |
+| Where do PFAS appear? | [[PFAS across US federal law]] |
+| Which acronym is this? | [[Acronyms and glossary]] |
+
+## All core analysis pages
+[[TSCA - inventory, new chemicals, risk evaluation and reporting quick guide]] · [[TSCA section 6 - banned and restricted chemicals and their deadlines]] · [[HazCom 2024 - what changes for classification, labels and SDS]] · [[Worker protection - HazCom, PELs, PSM and HAZWOPER]] · [[FIFRA - antimicrobial pesticides, affected industries and alignment with other laws]] · [[Release reporting and emergency planning - EPCRA, CERCLA and TRI]] · [[Chemical accident prevention - PSM, RMP and CFATS]] · [[Hazardous waste - from characteristic waste to cradle-to-grave control]] · [[Air and water - CAA and CWA obligations for chemical suppliers]] · [[Hazardous materials transport - HMR quick guide for shippers]] · [[Security and trade controls - CFATS, CWC, precursors, explosives and mercury exports]] · [[Consumer product safety - CPSA, FHSA and PPPA for household chemicals]] · [[Core horizontal legislation - how the core laws fit together]] · [[Core horizontal legislation - overview of decision-making bodies and timeline]] · [[Core horizontal legislation - deadlines and action checklist]] · [[PFAS across US federal law]]
+
+## Not in this layer
+- **No voluntary ecolabel layer yet.** The EU sister wiki has an ecolabel group; this US wiki has none. The nearest instrument is the FTC Green Guides (16 CFR Part 260), which are guidance on environmental marketing claims and are covered in the industry layer, see [[FTC Green Guides (16 CFR Part 260)]] and [[Environmental marketing claims]] (Source: [[16 CFR Part 260 - Guides for the Use of Environmental Marketing Claims (Green Guides) - summary]], § 260.1).
+- **Sector laws** (FDA food, cosmetics, drugs and devices, consumer-product standards for toys and textiles, packaging labelling, effluent guidelines for specific industries) are in [[Industries - start here]].
+- **State laws** are outside the corpus; see [[Federal preemption and state chemical laws]] for the limits federal law places on them.
+
+## Agencies
+[[Environmental Protection Agency (EPA)]] · [[Occupational Safety and Health Administration (OSHA)]] · [[National Institute for Occupational Safety and Health (NIOSH)]] · [[Consumer Product Safety Commission (CPSC)]] · [[Food and Drug Administration (FDA)]] · [[Federal Trade Commission (FTC)]] · [[Pipeline and Hazardous Materials Safety Administration (PHMSA)]] · [[Drug Enforcement Administration (DEA)]] · [[Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF)]] · [[Department of Homeland Security (DHS) and CISA]] · [[Chemical Safety and Hazard Investigation Board (CSB)]] · [[Science Advisory Committee on Chemicals (SACC)]] · [[State emergency response commissions and local emergency planning committees]]
