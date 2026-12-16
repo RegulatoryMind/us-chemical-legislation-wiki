@@ -15,7 +15,7 @@ Built for regulatory affairs experts, product stewards, formulators and anyone b
 ![Broken links](https://img.shields.io/badge/broken_links-0-brightgreen)
 ![Format](https://img.shields.io/badge/format-Markdown_%7C_Obsidian-black)
 
-[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/us/chemicals/) · [**EU edition**](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki)
+[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/us/chemicals/) · [**EU edition**](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) · [**UK edition**](https://github.com/RegulatoryMind/uk-chemical-legislation-wiki)
 
 </div>
 
@@ -33,9 +33,11 @@ This repository gives you three things, free to reuse:
 | 🧠 | **[`wiki/`](wiki/index.md)** – 481 interlinked pages: a summary of every text, 161 legislation pages, 49 concepts, 13 agency pages, 64 analyses across 15 industries, every claim cited to U.S.C. section, CFR section or FR page | Regulatory experts who want the analysis, not just the text |
 | ⚙️ | **[`workflows/`](workflows/) + [`tools/`](tools/)** – the method used to build and maintain the wiki with an AI assistant, ready to copy | Experts who want to build the same thing for their own sector or country |
 
-🌐 **See it online at [legislationwiki.com/us](https://legislationwiki.com/us/chemicals/)** – the same knowledge base published as a searchable website, next to the [EU edition](https://legislationwiki.com/eu/).
+🌐 **See it online at [legislationwiki.com/us](https://legislationwiki.com/us/chemicals/)** – the same knowledge base published as a searchable website, next to the [EU](https://legislationwiki.com/eu/) and [UK](https://legislationwiki.com/uk/chemicals/) editions.
 
 🇪🇺 **Sister repository:** [EU Chemical Legislation Wiki](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) – 101 EU acts (REACH, CLP, BPR, EU Ecolabel …) with the same structure.
+
+🇬🇧 **Sister repository:** [UK Chemical Legislation Wiki](https://github.com/RegulatoryMind/uk-chemical-legislation-wiki) – 67 UK texts (UK REACH, GB CLP, GB BPR, COSHH, COMAH, waste and water law …) with a Great Britain / Northern Ireland / EU divergence analysis, also online at [legislationwiki.com/uk](https://legislationwiki.com/uk/chemicals/).
 
 ---
 
