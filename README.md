@@ -15,7 +15,7 @@ Built for regulatory affairs experts, product stewards, formulators and anyone b
 ![Broken links](https://img.shields.io/badge/broken_links-0-brightgreen)
 ![Format](https://img.shields.io/badge/format-Markdown_%7C_Obsidian-black)
 
-[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/us/chemicals/) · [**EU edition**](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) · [**UK edition**](https://github.com/RegulatoryMind/uk-chemical-legislation-wiki)
+[**Get the legal texts**](#1-download-the-legal-texts-for-your-ai-project) · [**Use the wiki**](#2-use-the-wiki-and-its-analyses) · [**Build your own**](#3-build-and-grow-your-own-wiki-with-ai) · [**See it live**](https://legislationwiki.com/us/chemicals/) · [**EU edition**](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) · [**UK edition**](https://github.com/RegulatoryMind/uk-chemical-legislation-wiki) · [**China edition**](https://github.com/RegulatoryMind/cn-chemical-legislation-wiki)
 
 </div>
 
@@ -38,6 +38,8 @@ This repository gives you three things, free to reuse:
 🇪🇺 **Sister repository:** [EU Chemical Legislation Wiki](https://github.com/RegulatoryMind/eu-chemical-legislation-wiki) – 101 EU acts (REACH, CLP, BPR, EU Ecolabel …) with the same structure.
 
 🇬🇧 **Sister repository:** [UK Chemical Legislation Wiki](https://github.com/RegulatoryMind/uk-chemical-legislation-wiki) – 67 UK texts (UK REACH, GB CLP, GB BPR, COSHH, COMAH, waste and water law …) with a Great Britain / Northern Ireland / EU divergence analysis, also online at [legislationwiki.com/uk](https://legislationwiki.com/uk/chemicals/).
+
+🇨🇳 **Sister repository:** [China Chemical Legislation Wiki](https://github.com/RegulatoryMind/cn-chemical-legislation-wiki) – 12 texts of mainland China (Ecological Environment Code, new chemical substances, hazardous chemicals, pesticides, cosmetics …) with every wiki page in English and Simplified Chinese, also online at [legislationwiki.com/ch](https://legislationwiki.com/ch/chemicals/).
 
 ---
 
