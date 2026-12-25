@@ -2,7 +2,7 @@
 
 # 🧪 US Chemical Legislation Wiki
 
-**190 US federal chemical legal texts in clean Markdown + a 481-page, AI-built, fully cited wiki that explains how they fit together.**
+**190 US federal chemical legal texts in clean Markdown + a 481-page, fully cited wiki that explains how they fit together.**
 
 Built for regulatory affairs experts, product stewards, formulators and anyone building **AI tools on US chemical law**.
 
